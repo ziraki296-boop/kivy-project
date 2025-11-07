@@ -1,0 +1,6 @@
+services:
+  kivyproject:
+    image: kivyproject
+    build:
+      context: .
+      dockerfile: ./Dockerfile

@@ -1,0 +1,10 @@
+# NOTE: kivy is intentionally NOT installed via pip in this venv because
+# building Kivy wheels for your current Python (3.13) can fail with
+# "ModuleNotFoundError: No module named 'cgi'" during wheel build.
+# Use the system package (sudo apt install python3-kivy) for local runs,
+# or create a venv with Python 3.11/3.10 and install Kivy there.
+# If you do want pip to install Kivy, uncomment a compatible version below.
+# kivy==2.2.1
+kivy==2.2.1
+buildozer==1.5.0
+cython<3
